@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+streamlit
+scipy
+statsmodels
+sqlalchemy
+pymysql
+ipykernel
+groq
+python-dotenv
