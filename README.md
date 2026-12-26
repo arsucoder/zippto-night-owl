@@ -7,6 +7,12 @@ The project combines data cleaning, SQL analytics, unit economics, randomized ex
 
 ---
 
+## Live Dashboard
+
+Zippto-night-owl - https://zippto-night-owl-arslan-eqbal.streamlit.app/
+
+---
+
 ## 📌 Project Overview
 
 Zippto launched a midnight-to-4 AM delivery service across four cities. After eight weeks, the business faced a strategic question:
@@ -345,8 +351,6 @@ The Streamlit dashboard includes:
 - Experiment-group comparison.
 - Order-level drill-down and CSV export.
 - Natural-language analytics assistant.
-
-**Live dashboard:** To be added after Streamlit Community Cloud deployment.
 
 ---
 
