@@ -128,7 +128,8 @@ def ask_ai(question):
             },
             {"role": "user", "content": question}
         ],
-        reasoning_effort="none"
+        reasoning_effort="none",
+        max_tokens=800
     )
 
     return response.choices[0].message.content
