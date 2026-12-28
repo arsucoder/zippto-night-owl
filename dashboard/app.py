@@ -368,7 +368,7 @@ st.markdown("""
 div[data-testid="stPopover"] {
     position: fixed !important;
     right: 25px !important;
-    bottom: 25px !important;
+    bottom: 45px !important;
     left: auto !important;
     width: fit-content !important;
     max-width: fit-content !important;
